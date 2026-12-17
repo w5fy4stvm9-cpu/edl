@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [bkerler](https://github.com/bkerler) project's [edl](https://github.com/bkerler/edl). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original GPL-3.0 license is kept unchanged.
+
 # Qualcomm Sahara / Firehose Attack Client / Diag Tools
 (c) B. Kerler 2018-2026
 Licensed under GPLv3 license.
